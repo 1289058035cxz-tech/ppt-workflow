@@ -1,4 +1,4 @@
 interface:
   display_name: "PPT 工作流"
-  short_description: "按模板规划内容、按需编写讲稿、双技能优化语言，并持续维护个人制作偏好"
-  default_prompt: "使用 $ppt-workflow，根据我的材料和排版要求推进 PPT 工作，并按需更新长期制作偏好。"
+  short_description: "按模板与场景制作 PPT，用图表、案例和分析讲清重点，分开展示内容和演讲安排"
+  default_prompt: "使用 $ppt-workflow，根据我的材料、受众和模板制作 PPT，讲清关键证据和取舍，检查内容与排版后交付。"
